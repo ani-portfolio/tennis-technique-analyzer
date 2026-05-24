@@ -1,0 +1,9 @@
+yt-dlp>=2026.3
+mediapipe>=0.10
+opencv-python>=4.13
+numpy>=2.4
+pandas>=3.0
+pyarrow>=24.0
+ruff>=0.15
+pytest>=9.0
+scipy>=1.17
